@@ -1,0 +1,7 @@
+s = input()
+letters = set(s)
+letters.discard('{')
+letters.discard('}')
+letters.discard(',')
+letters.discard(' ')
+print(len(letters))
